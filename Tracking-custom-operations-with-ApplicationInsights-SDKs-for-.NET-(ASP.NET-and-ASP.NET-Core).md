@@ -410,5 +410,5 @@ In the above example, we use `telemetryClient.StartOperation` to create `Depende
 
 If the task was started from some background thread that does not have any Activity associated with it, `BackgroundTask` will not have any parent, but can have nested operations and all telemetry reported from the task will be correlated to the `DependencyTelemetry` created by the `BackgroundTask`.
 
-# 'Outgoing' dependencies tracking
+# Outgoing dependencies tracking
 Please refer to the `Enqueue` method in the ServiceBus Queue or Azure Storage Queue examples.
