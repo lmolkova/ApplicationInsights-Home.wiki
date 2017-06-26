@@ -153,7 +153,6 @@ For the HTTP communication, we have created a protocol to pass correlation detai
 
         // Start Activity and telemetry and set telemetry Id
         activity.Start();
-        telemetry.Start();
         telemetry.Context.Operation.Id = activity.RootId;
         telemetry.Context.Operation.ParentId = activity.ParentId;
         telemetry.Id = activity.Id;
